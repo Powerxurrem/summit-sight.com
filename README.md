@@ -1,6 +1,6 @@
 # Summit Sight
 
-An independent creative production studio website. Next.js 16.2, React 19, TypeScript and Tailwind CSS 4. Six static pages, structured local content and reusable client components. Existing Vercel configuration and Git remote are retained. No database, CRM, accounts, analytics or new runtime dependencies.
+An independent AI research and development portfolio, with Vestaryn as the flagship project and retained creative studies. Next.js 16.2, React 19, TypeScript and Tailwind CSS 4. Eight static pages, structured local content and reusable client components. The existing Vercel connection and Git remote are retained. No database, CRM, accounts, analytics or new runtime dependencies.
 
 ## Local preview
 
@@ -20,11 +20,13 @@ npm.cmd run start -- --port 3100
 
 | Route | Purpose |
 | --- | --- |
-| `/` | Cinematic landing page, selected work, four service previews, comparison |
+| `/` | Independent research positioning, Vestaryn, project previews and selected visual studies |
+| `/vestaryn` | Orchestration architecture, scoped demonstrations, evidence and limitations |
+| `/projects` | Vestaryn, Cinema Lab, Silen and Crown of Ashes with project status |
 | `/services` | Four service details with applications, inputs and deliverables |
 | `/work` | Image lightbox, before/after, environment tabs, image-sequence viewer, videos |
 | `/how-it-works` | Five proposed production stages and briefing guidance |
-| `/about` | Independent studio positioning and creative principles |
+| `/about` | Independent research positioning and principles |
 | `/contact` | Validated inquiry draft, copy and text-download options |
 
 Obsolete product, book, software and arcade routes have been removed. History remains recoverable from the original commit. The separate `oddloop-mobile/` directory remains untouched and is excluded from this web app's checks.
@@ -53,13 +55,13 @@ The [soap contact sheet](docs/ss-002/soap-accepted-views.jpg), [front/back label
 
 The prior website's public mailbox, `summit-sight@hotmail.com`, is retained in `studioEmail`. No verified web submission endpoint was found; mailbox deliverability has not been independently verified. The form validates five fields and prepares a draft link. The visitor opens an email app, then reviews and sends there. It never reports delivery. Copy and download alternatives support visitors without an email app. Long briefs avoid truncated mailto links and instruct visitors to paste or attach the full text.
 
-Before launch, confirm the mailbox and set `SITE_URL` to the verified canonical origin in the existing Vercel environment. If absent, metadata uses Vercel's `VERCEL_PROJECT_PRODUCTION_URL`, then `http://localhost:3100` locally. This setting contains no secret. No environment files were changed or added.
+`SITE_URL` can override the canonical origin; the default is `https://summit-sight.com`. Public metadata permits indexing and `/sitemap.xml` lists all eight pages. This setting contains no secret. No environment files were changed or added.
 
 If direct delivery is required later, connect a verified endpoint and implement server validation, abuse handling and genuine response/error states before changing delivery copy. No backend is needed for the current email-draft flow.
 
 ## Checks
 
-The Home page's Virtual Stage showcase follows the existing cinematic studies at `/#virtual-stage`. It uses the real WEB-MOTION-002 clips, a shared play/pause control and three world selections. Desktop pairs the original clay interval with the selected result; mobile features the result with a **Compare original** toggle. Playback starts only on request, loops both clips together, and pauses offscreen, when the tab is hidden or when reduced motion is requested. Only clay and the selected world are loaded after Play. See [WEB-005 delivery and exact source paths](docs/web-005/README.md) and the [media manifest](docs/web-005/media-manifest.json).
+The Work page's Virtual Stage showcase follows the existing cinematic studies at `/work#virtual-stage`. It uses the real WEB-MOTION-002 clips, a shared play/pause control and three world selections. Desktop pairs the original clay interval with the selected result; mobile features the result with a **Compare original** toggle. Playback starts only on request, loops both clips together, and pauses offscreen, when the tab is hidden or when reduced motion is requested. Only clay and the selected world are loaded after Play. See [WEB-005 delivery and exact source paths](docs/web-005/README.md) and the [media manifest](docs/web-005/media-manifest.json).
 
 Additional checks for this showcase:
 
@@ -76,7 +78,7 @@ node scripts/verify-cinematic-studies.mjs
 npm.cmd run lint
 npm.cmd run build
 node --test scripts/turnaround-controls.test.mjs
-node scripts/verify-site.mjs
+npm.cmd run verify
 ```
 
 The control tests use Node 24's built-in TypeScript support. Run the last check against a production preview on port 3100, or set `PREVIEW_URL`. It verifies page responses, navigation links, metadata, local media, removed-route 404s, media budgets, native control markup, reference/frame order, configuration, full image decoding, matching dimensions and responsive image optimization. It does not substitute for browser interaction or visual inspection.
@@ -85,4 +87,4 @@ See [docs/verification.md](docs/verification.md) for this delivery's verificatio
 
 ## Deployment
 
-Production deploys from `main` through the existing GitHub/Vercel connection. The user explicitly authorized publishing WEB-005, including the coordinated looping adjustment, on 24 November 2026. See [the release record](docs/releases/2026-11-24.json). Existing domain, Vercel connection, environment configuration and remote are retained. Automated browser interaction remains unverified; build, regression and HTTP/media delivery checks are recorded separately.
+Production deploys from `main` through the existing GitHub/Vercel connection. The user explicitly authorized publishing WEB-006, including the How Vestaryn Works section, on 6 December 2026. See [the release notes](docs/web-006/README.md). The existing domain, Vercel connection, environment configuration and remote are retained. Browser checks, build checks and HTTP/media delivery checks are recorded separately.

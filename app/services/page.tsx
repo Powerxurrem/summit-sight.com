@@ -6,13 +6,13 @@ import { ServiceVisual } from "../components/service-visuals";
 import styles from "../components/service-visuals.module.css";
 import "../components/secondary.css";
 
-export const metadata: Metadata = { title:"Services",description:"Premium product photography and AI imagery, 360° product visuals, cinematic video and post-production from Summit Sight." };
+export const metadata: Metadata = { title:"Creative Capabilities",description:"Explore Summit Sight’s retained creative production capabilities and proposed project process, alongside its independent AI research.",alternates:{canonical:"/services"},openGraph: { images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Summit Sight — Independent AI Research & Development" }],title:"Creative Capabilities — Summit Sight",description:"Product imagery, multi-angle studies, cinematic video and post-production. Scope and feasibility are agreed for each project.",url:"/services"} };
 export default function Services() {
   return <main id="main">
     <section className="page-container page-intro">
-      <p className="eyebrow">WHAT WE CREATE / OUR SERVICES</p>
+      <p className="eyebrow">CREATIVE PRODUCTION / CAPABILITIES</p>
       <h1>Your vision.<br/><em>New possibilities.</em></h1>
-      <p>Thoughtful imagery. Considered motion. The finishing details.<br/>Creative production shaped around your product and your brief.</p>
+      <p>Thoughtful imagery. Considered motion. The finishing details.<br/>The retained creative side of Summit Sight. These are possible project approaches; scope, feasibility and deliverables are agreed individually. The studies are independent concepts, not client case studies.</p>
       <nav className="detail-service-nav" aria-label="Services on this page">
         {services.map(service => <a key={service.id} href={`#${service.id}`}><span>{service.number}</span>{service.shortTitle}<Arrow diagonal/></a>)}
       </nav>

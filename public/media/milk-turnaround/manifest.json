@@ -12,8 +12,7 @@
       ],
       "width": 1024,
       "height": 1024,
-      "bytes": 44616,
-      "source": "exec-35d3bb81-18d4-47a7-b4fb-8fa2befdb722.png"
+      "bytes": 44616
     },
     {
       "angle": 45,
@@ -24,8 +23,7 @@
       ],
       "width": 1024,
       "height": 1024,
-      "bytes": 63716,
-      "source": "exec-0e637aed-9baf-40a2-9b97-50cc2575b38f.png"
+      "bytes": 63716
     },
     {
       "angle": 90,
@@ -35,8 +33,7 @@
       ],
       "width": 1024,
       "height": 1024,
-      "bytes": 37412,
-      "source": "exec-379bb11d-8a49-4979-88ed-7f24ec2e2679.png"
+      "bytes": 37412
     },
     {
       "angle": 135,
@@ -47,8 +44,7 @@
       ],
       "width": 1024,
       "height": 1024,
-      "bytes": 61810,
-      "source": "exec-9064efac-d264-42ed-acd0-452f126efa6f.png"
+      "bytes": 61810
     },
     {
       "angle": 180,
@@ -58,8 +54,7 @@
       ],
       "width": 1024,
       "height": 1024,
-      "bytes": 45232,
-      "source": "exec-d91eb889-e4d5-420b-8cc7-def432c61fcc.png"
+      "bytes": 45232
     },
     {
       "angle": 225,
@@ -70,8 +65,7 @@
       ],
       "width": 1024,
       "height": 1024,
-      "bytes": 55924,
-      "source": "exec-4f636eeb-43a8-4dd2-94da-f53f8950e430.png"
+      "bytes": 55924
     },
     {
       "angle": 270,
@@ -81,8 +75,7 @@
       ],
       "width": 1024,
       "height": 1024,
-      "bytes": 35650,
-      "source": "exec-abcee97c-366b-4486-adb3-c34d6899752c.png"
+      "bytes": 35650
     },
     {
       "angle": 315,
@@ -93,8 +86,7 @@
       ],
       "width": 1024,
       "height": 1024,
-      "bytes": 59004,
-      "source": "exec-164b58c2-a173-498d-8a03-02649cb25dcc.png"
+      "bytes": 59004
     }
   ]
 }

@@ -1,0 +1,32 @@
+.diagram{margin-top:42px;min-width:0}
+.label{font-size:10px;letter-spacing:.15em;line-height:1.6;color:var(--gold)}
+.hq{max-width:660px;margin-inline:auto;padding:27px 30px 29px;text-align:center;border:1px solid #f1eee752;background:#f1eee705}
+.hq h3{font-size:34px;letter-spacing:.02em;margin:10px 0 14px}
+.hq>p:last-child{font-size:15px;line-height:1.85;color:#d0ccc1}
+.connector{position:relative;display:flex;justify-content:center;flex-wrap:wrap;gap:12px 38px;padding:31px 18px;font-size:12px;color:#c9c4b8;text-align:center}
+.connector:before,.connector:after{content:"";position:absolute;left:50%;width:1px;height:13px;background:#c5ad8070}
+.connector:before{top:0}.connector:after{bottom:0}
+.connector>span{display:flex;gap:10px;align-items:center}
+.connector>span>span{color:var(--gold);font-size:19px;line-height:1}
+.orchestrator{padding:32px;border:1px solid #c5ad808c;background:linear-gradient(135deg,#26261f,#1a1b17)}
+.layerHeading{display:flex;justify-content:space-between;align-items:center;gap:24px}
+.layerHeading h3{font-size:36px;margin-top:12px;letter-spacing:-.03em}
+.layerHeading>p{font-size:13px;line-height:1.8;text-align:right}
+.responsibilities{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 30px;margin-top:32px}
+.responsibilities>div{border-top:1px solid #c5ad8047;padding-top:18px;min-width:0}
+.responsibilities h4{font-size:16px;line-height:1.4;font-weight:450;color:var(--ivory);margin:0 0 10px}
+.responsibilities p{font-size:13px;line-height:1.8}
+.specialists{padding:29px 32px 32px;border:1px solid var(--line);background:#ffffff02}
+.specialists .layerHeading h3{font-size:30px}
+.departments{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px;list-style:none;padding:0;margin:29px 0 0}
+.departments li{display:flex;align-items:start;gap:13px;min-width:0;padding:16px 13px;border:1px solid var(--line);background:#14141365}
+.departments li>span:first-child{font-size:12px;color:var(--gold);line-height:1.8}
+.departmentId{display:block;font-size:9px;color:var(--muted);margin-bottom:5px}
+.departments strong{display:block;font-size:12px;line-height:1.6;font-weight:400;color:#ddd9ce}
+.departments .inspection{border-color:#c5ad8070;background:#c5ad8008}
+.caption{margin-top:25px;padding-left:22px;border-left:2px solid #c5ad8070}
+.caption p{font-size:13px;line-height:1.9;max-width:960px}
+.caption p+p{margin-top:13px;font-size:12px}
+.caption strong{font-weight:450;color:var(--ivory)}
+@media(max-width:1050px){.responsibilities{grid-template-columns:repeat(2,minmax(0,1fr))}.departments{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.diagram{margin-top:30px}.hq{padding:23px 20px}.hq>p:last-child{font-size:14px}.connector{flex-direction:column;align-items:center;gap:11px;padding:27px 4px;font-size:11px}.connector>span{gap:9px}.orchestrator,.specialists{padding:24px 20px}.layerHeading{flex-direction:column;align-items:start;gap:15px}.layerHeading h3{font-size:31px}.layerHeading>p{text-align:left;font-size:13px}.layerHeading>p br{display:none}.responsibilities{gap:23px 20px;margin-top:27px}.responsibilities h4{font-size:15px}.responsibilities p{font-size:12px}.departments{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:25px}.departments li{padding:13px 10px;gap:9px}.departments strong{font-size:11px}.departmentId{font-size:8px}.caption{padding-left:17px}.caption p{font-size:12px}.caption p+p{font-size:11px}}

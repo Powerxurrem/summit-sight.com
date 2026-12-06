@@ -14,6 +14,8 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     // Separate standalone project, not part of the Next.js app.
     "oddloop-mobile/**",
+    // Isolated local review copies and private verification receipts.
+    ".local/**",
   ]),
 ]);
 

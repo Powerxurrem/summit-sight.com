@@ -13,8 +13,7 @@
       "nozzleDirection": "toward camera",
       "width": 1024,
       "height": 1024,
-      "bytes": 53076,
-      "source": "exec-5aa61f86-cad3-4eef-b760-f6e7e848bba8.png"
+      "bytes": 53076
     },
     {
       "angle": 45,
@@ -26,8 +25,7 @@
       "nozzleDirection": "left, toward camera",
       "width": 1024,
       "height": 1024,
-      "bytes": 50104,
-      "source": "exec-03c0fd47-504e-456a-b7b8-62c7134193e1.png"
+      "bytes": 50104
     },
     {
       "angle": 90,
@@ -38,8 +36,7 @@
       "nozzleDirection": "left",
       "width": 1024,
       "height": 1024,
-      "bytes": 20502,
-      "source": "exec-32bdf526-9bc0-4885-9878-f61ffba4dfaa.png"
+      "bytes": 20502
     },
     {
       "angle": 135,
@@ -51,8 +48,7 @@
       "nozzleDirection": "left, away from camera",
       "width": 1024,
       "height": 1024,
-      "bytes": 53658,
-      "source": "exec-aa1a873f-7edc-44c9-8809-47986a6f03a6.png"
+      "bytes": 53658
     },
     {
       "angle": 180,
@@ -63,8 +59,7 @@
       "nozzleDirection": "away from camera",
       "width": 1024,
       "height": 1024,
-      "bytes": 55404,
-      "source": "exec-a2b2f0b8-8a84-4e02-aa6f-036e1b1eae01.png"
+      "bytes": 55404
     },
     {
       "angle": 225,
@@ -76,8 +71,7 @@
       "nozzleDirection": "right, away from camera",
       "width": 1024,
       "height": 1024,
-      "bytes": 54632,
-      "source": "exec-b5c67b7f-9361-496a-96e6-75ee340ffa9e.png"
+      "bytes": 54632
     },
     {
       "angle": 270,
@@ -88,8 +82,7 @@
       "nozzleDirection": "right",
       "width": 1024,
       "height": 1024,
-      "bytes": 19788,
-      "source": "exec-decd526e-4e63-4ac4-9a73-ce8699d0593b.png"
+      "bytes": 19788
     },
     {
       "angle": 315,
@@ -101,8 +94,7 @@
       "nozzleDirection": "right, toward camera",
       "width": 1024,
       "height": 1024,
-      "bytes": 54564,
-      "source": "exec-aa8fab7c-b13d-453b-ad0d-9ab67f9a1b44.png"
+      "bytes": 54564
     }
   ]
 }
