@@ -1,0 +1,8 @@
+Use case: identity-preserve.
+Asset type: wide editorial artist portrait for Summit Sight Studios, approximately 16:9.
+Input image: the existing LENA portrait is the identity reference and edit target. Preserve her recognizable face, warm olive complexion, brown eyes, long dark brown hair and adult age. She is the same fictional woman.
+Primary request: reimagine LENA as the archmage she truly is, with the intimate, soulful late-night mood of an R&B / deep-house artist portrait.
+Scene: an open stone terrace of a refined magical academy at night, softly out of focus, with distant arches and a deep blue starry sky. Warm lamplight and soft moonlight, quiet atmospheric depth.
+Subject: LENA in a relaxed, self-possessed waist-up portrait, looking toward camera, a subtle knowing smile with closed lips. Dark flowing hair partly gathered back, elegant charcoal and midnight-blue layered mage robes with restrained bronze embroidery, beautiful natural fabric and a refined neckline. One hand relaxed at waist height with a tiny warm arcane glow and a few fine luminous filaments, graceful natural hands. No showy combat pose.
+Style: cinematic photoreal editorial portrait, premium album-artist photography, realistic skin texture, refined and emotionally inviting. Face sharply resolved, setting soft, balanced wide framing with breathing room.
+Constraints: keep the identity from the reference; change costume, pose and environment to communicate her archmage character. Retain the soulful intimate artist presence. No microphone, no modern city, no cyberpunk neon, no nightclub, no DJ equipment, no futuristic leather corset, no wizard hat, no armor, no giant spell circles, no text, logo or watermark. Opaque background.

@@ -1,0 +1,70 @@
+.player{--copper:#d3a184;--line:#e0ceba26;color:#f5eee7;background:radial-gradient(ellipse at 100% 0,#a162401f,transparent 55%),#19161b;border:1px solid var(--line);padding:clamp(20px,3.5vw,42px);box-shadow:0 24px 70px #0002}
+.eyebrow{display:block;color:var(--copper)!important;font-size:9px;letter-spacing:.17em;line-height:1.6;margin-bottom:12px}
+.nowPlaying{display:flex;align-items:flex-end;justify-content:space-between;gap:22px}
+.nowPlaying h3{font-family:Georgia,"Times New Roman",serif;font-size:32px;line-height:1.2;letter-spacing:-.03em;margin-bottom:9px}
+.status{font-size:10px;flex-shrink:0;color:#baabb1!important}
+.disclosure{font-size:9px;color:#d9b7a4!important;margin-top:22px;letter-spacing:.04em}
+.timeline{margin-top:24px}
+.player input[type=range]{display:block;width:100%;height:28px;margin:0;accent-color:var(--copper);cursor:pointer}
+.player input[type=range]:disabled{opacity:.3;cursor:default}
+.times{display:flex;justify-content:space-between;font-size:10px;color:#b9aab0;font-variant-numeric:tabular-nums}
+.controls,.transport,.volume{display:flex;align-items:center}
+.controls{justify-content:space-between;gap:20px;margin:17px 0 30px}
+.transport{gap:9px}
+.player button{font:inherit}
+.iconButton,.playButton{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;border:1px solid transparent;cursor:pointer;transition:background .16s,color .16s}
+.iconButton{width:44px;height:44px;padding:11px;border-radius:50%;color:#e7ddd3;background:transparent}
+.iconButton:hover:enabled{background:#ffffff0f}
+.playButton{width:58px;height:58px;padding:18px;border-radius:50%;color:#201a16;background:var(--copper)}
+.playButton:hover:enabled{background:#e6bd98}
+.iconButton svg,.playButton svg{display:block;width:100%;height:100%}
+.iconButton:disabled,.playButton:disabled{opacity:.3;cursor:default}
+.player button:focus-visible,.player input:focus-visible{outline:2px solid #f1caa7;outline-offset:4px}
+.volume{gap:4px;width:160px}
+.volume input{min-width:0}
+.error{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px;padding:15px;margin-bottom:20px;border:1px solid #e0a28959;background:#8f432b1a}
+.error p{font-size:12px}
+.error button{min-height:44px;padding:7px 12px;border:1px solid var(--copper);color:#f5eee7;background:transparent}
+.trackList{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.trackList li{border-bottom:1px solid var(--line)}
+.track{display:flex;width:100%;align-items:center;gap:16px;padding:18px 12px;border:0;text-align:left;color:#eee5db;background:transparent;transition:background .16s}
+.track:hover:enabled{background:#e0ceba0b}
+.track.selected{background:#d6aa8312}
+.track:disabled{color:#aaa0a5;cursor:default}
+.trackNumber{flex-shrink:0;width:25px;color:#baacb2;font-size:10px;font-variant-numeric:tabular-nums;text-align:center}
+.trackText{display:flex;min-width:0;flex:1;flex-direction:column;gap:5px}
+.trackTitle{font-size:13px;line-height:1.45;overflow-wrap:anywhere}
+.trackNote{font-size:10px;line-height:1.7;color:#b9abb1}
+.trackState{flex-shrink:0;color:var(--copper);font-size:8px;letter-spacing:.07em;line-height:1.6;text-transform:uppercase}
+.track:disabled .trackState{color:#aaa0a5}
+.credit{margin-top:20px;font-size:10px;line-height:1.8}
+.srOnly{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.collectionButton{flex-shrink:0;min-height:44px;background:transparent;color:var(--copper);border:1px solid var(--line);padding:10px 15px;font-size:10px!important;cursor:pointer}
+.collectionButton:disabled{opacity:.4;cursor:default}
+.fullTransport{display:grid;grid-template-columns:auto minmax(0,1fr) 150px;align-items:center;gap:22px;margin:25px 0}
+.sharedSeek{display:flex;align-items:center;gap:10px;font-size:10px;font-variant-numeric:tabular-nums;color:#c7b9b5;min-width:0}
+.sharedSeek input{min-width:20px;flex:1}
+.featuredBadge{display:inline-block;margin-left:12px;border:1px solid #d3a18455;padding:2px 6px;font-size:7px;letter-spacing:.1em;color:var(--copper)}
+.selectedLabel{display:block;font-size:7px;opacity:.8}
+.miniSpace{height:110px}
+.miniPlayer.player{position:fixed;inset:auto 18px 16px;z-index:90;max-width:1060px;margin:auto;padding:13px 20px;display:grid;grid-template-columns:minmax(160px,.8fr) minmax(0,1.2fr);gap:22px;align-items:center;border:1px solid #d3a18466;border-radius:4px;background:#1a171cf5;box-shadow:0 12px 50px #0009;backdrop-filter:blur(16px)}
+.miniIdentity{display:flex;flex-direction:column;gap:4px;min-width:0}
+.miniLabel{font-size:7px;letter-spacing:.16em;color:var(--copper)}
+.miniTitle{font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.miniCredit{font-size:9px;color:#b9aab1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.miniCredit a:hover,.miniTitle:hover{color:var(--copper)}
+.miniPlayer a:focus-visible{outline:2px solid #f1caa7;outline-offset:4px}
+.miniPlayer.player{bottom:max(16px,env(safe-area-inset-bottom))}
+.compactTransport{display:grid;grid-template-columns:auto minmax(0,1fr) 38px;gap:12px;align-items:center}
+.compactTransport .playButton{width:38px;height:38px;padding:11px}
+.compactTransport .iconButton{width:36px;height:38px;padding:9px}
+.compactTransport .transport{gap:0}
+.compactTransport .volume{width:38px}
+.compactTransport .error,.fullTransport .error{grid-column:1/-1;margin:0;padding:8px 12px}
+.compactTransport .error p{font-size:10px}
+.compactTransport .error button{border-radius:0;font-size:10px}
+@media(max-width:760px){.miniPlayer.player{inset:auto 10px 10px;grid-template-columns:minmax(0,1fr);gap:8px;padding:10px 14px}.miniIdentity{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px}.miniLabel{display:none}.miniCredit{max-width:42vw;font-size:8px}.miniTitle{font-size:12px}.compactTransport{gap:8px;grid-template-columns:auto minmax(0,1fr) 34px}.compactTransport .sharedSeek{font-size:9px;gap:6px}.miniSpace{height:135px}.fullTransport{grid-template-columns:auto minmax(0,1fr);gap:15px}.fullTransport .volume{grid-column:1/-1;width:150px}.trackList{margin-top:20px}}
+@media(max-width:600px){.nowPlaying{flex-direction:column;align-items:flex-start;gap:15px}.controls{gap:5px}.volume{width:115px}.transport{gap:2px}.track{gap:9px;padding-inline:3px}.trackState{max-width:65px;font-size:8px;text-align:right}.trackNumber{width:18px}}
+@media(max-width:360px){.controls{flex-wrap:wrap;gap:18px}.volume{width:100%}.volume input{max-width:130px}}
+@media(prefers-reduced-motion:reduce){.player button{transition:none}}
+@media(max-width:760px){.miniPlayer.player{bottom:max(10px,env(safe-area-inset-bottom))}}

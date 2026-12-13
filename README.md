@@ -1,6 +1,8 @@
 # Summit Sight
 
-An independent AI research and development portfolio, with Vestaryn as the flagship project and retained creative studies. Next.js 16.2, React 19, TypeScript and Tailwind CSS 4. Eight static pages, structured local content and reusable client components. The existing Vercel connection and Git remote are retained. No database, CRM, accounts, analytics or new runtime dependencies.
+An independent AI research and development portfolio, with Vestaryn as the flagship project and retained creative studies. Next.js 16.2, React 19, TypeScript and Tailwind CSS 4. Nineteen content routes, structured local content and reusable client components. The existing Vercel connection and Git remote are retained. No database, CRM, accounts, analytics or new runtime dependencies.
+
+The current release is [WEB012: Vestaryn identity and Studios](docs/web-012-release/README.md), including the production environment architecture, Crown of Ashes and the local music catalogue.
 
 ## Local preview
 
@@ -22,6 +24,8 @@ npm.cmd run start -- --port 3100
 | --- | --- |
 | `/` | Independent research positioning, Vestaryn, project previews and selected visual studies |
 | `/vestaryn` | Orchestration architecture, scoped demonstrations, evidence and limitations |
+| `/crown-of-ashes` | Floating Academy, matched visual comparisons and development context |
+| `/studios` | Music catalogue, shared player, artist profiles and releases |
 | `/projects` | Vestaryn, Cinema Lab, Silen and Crown of Ashes with project status |
 | `/services` | Four service details with applications, inputs and deliverables |
 | `/work` | Image lightbox, before/after, environment tabs, image-sequence viewer, videos |
@@ -55,7 +59,7 @@ The [soap contact sheet](docs/ss-002/soap-accepted-views.jpg), [front/back label
 
 The prior website's public mailbox, `summit-sight@hotmail.com`, is retained in `studioEmail`. No verified web submission endpoint was found; mailbox deliverability has not been independently verified. The form validates five fields and prepares a draft link. The visitor opens an email app, then reviews and sends there. It never reports delivery. Copy and download alternatives support visitors without an email app. Long briefs avoid truncated mailto links and instruct visitors to paste or attach the full text.
 
-`SITE_URL` can override the canonical origin; the default is `https://summit-sight.com`. Public metadata permits indexing and `/sitemap.xml` lists all eight pages. This setting contains no secret. No environment files were changed or added.
+`SITE_URL` can override the canonical origin; the default is `https://summit-sight.com`. Public metadata permits indexing and `/sitemap.xml` lists the public content routes. This setting contains no secret. No environment files were changed or added.
 
 If direct delivery is required later, connect a verified endpoint and implement server validation, abuse handling and genuine response/error states before changing delivery copy. No backend is needed for the current email-draft flow.
 
@@ -87,4 +91,4 @@ See [docs/verification.md](docs/verification.md) for this delivery's verificatio
 
 ## Deployment
 
-Production deploys from `main` through the existing GitHub/Vercel connection. The user explicitly authorized publishing WEB-006, including the How Vestaryn Works section, on 6 December 2026. See [the release notes](docs/web-006/README.md). The existing domain, Vercel connection, environment configuration and remote are retained. Browser checks, build checks and HTTP/media delivery checks are recorded separately.
+Production deploys from `main` through the existing GitHub/Vercel connection. The user explicitly authorized publishing WEB012 on 13 December 2026, with the final LENA portrait direction on 14 December. The prior WEB-006 authorization remains recorded in its release notes. See [the release notes](docs/web-006/README.md). The existing domain, Vercel connection, environment configuration and remote are retained. Browser checks, build checks and HTTP/media delivery checks are recorded separately.

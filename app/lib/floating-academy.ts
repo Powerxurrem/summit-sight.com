@@ -1,0 +1,18 @@
+export const academyViews = [
+  { id: "hero", label: "The island", title: "The same island. A richer landscape.", copy: "Layered mineral texture and fractured faces develop the floating landmass beneath the Hall. Its original composition remains; repeated roots and broad forms still shape the silhouette." },
+  { id: "approach", label: "The approach", title: "An approach with a sense of arrival.", copy: "The Hall, entrance axis and Sapphire sky retain their framing. Darker, finely mottled ground changes the banks around the ceremonial route; fuller planting remains work ahead." },
+  { id: "cliff-path", label: "The cliff walk", title: "Stone, with more to read.", copy: "Received rock faces, mineral texture and small plant clumps bring more detail to the rim walk. The large boulder forms and sparse path-edge planting remain visible development choices." },
+  { id: "garden", label: "The gardens", title: "Smaller silhouettes. A different rhythm.", copy: "Finer branching crowns, fern fronds and upright shrub leaves replace the earlier placeholder masses. The beds remain sparse, with broad soil gaps and a single source tree species." },
+  { id: "overlook-inward", label: "Back to the garden", title: "A new view into the landscape.", copy: "A newly captured matched pose looks inward from the East landing. Both versions use the same camera, revealing finer leaves and local surface detail around the retained path and Hall.", supplemental: true },
+  { id: "undercroft", label: "The underside", title: "The floating silhouette, revealed.", copy: "Rock strata and local fractured faces enrich the underside. Its recurring descending root forms remain part of the unfinished silhouette." },
+  { id: "waterfall", label: "The waterfalls", title: "The fall takes another shape.", copy: "Streaked upper flow, unequal reaches and curved lower paths develop the earlier water forms. These are authored static surfaces: broad ribbons and pale flecks still leave convincing spray and mist unresolved." },
+  { id: "hero-west", label: "From the west", title: "Layers beneath the academy.", copy: "The western view follows the richer cliff treatment across the preserved island composition. Repeated bedding and rounded core families remain visible." },
+  { id: "hero-rear", label: "From the rear", title: "A different light on the same landmass.", copy: "The rear view retains the Hall and satellite placement while revealing the new surface treatment. Brighter illumination still exposes some of the inherited broad planes." },
+  { id: "hero-sky", label: "Sapphire Reach", title: "A landscape beneath another world.", copy: "The wide celestial view keeps the same planet and academy framing. Larger bedding changes read at this distance; fine vegetation details are less visible." },
+  { id: "court", label: "The court", title: "A protected architectural heart.", copy: "Masonry, arcades, paving and warm lights retain their alignment. This view preserves architectural context; most of the new landscape sits beyond the enclosing walls." },
+  { id: "gallery", label: "The gallery", title: "The warm passage remains.", copy: "Stone piers, timber beams and the lit corridor remain aligned against the cool sky. This is a view of the retained architecture rather than a test of the surrounding nature work." },
+  { id: "overlook", label: "The outward view", title: "The distance, held in place.", copy: "The original outward-facing overlook keeps its celestial view and small satellite. It supplies preserved context; the separate inward view shows the nearby landscape changes." },
+];
+
+export type AcademyVersion = "f007" | "f008";
+export function academyImage(view: string, version: AcademyVersion) { return `/media/web009d-f008/${version}-${view}.webp`; }

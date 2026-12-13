@@ -1,0 +1,666 @@
+{
+  "public/media/about-material-study.webp": {
+    "sha256": "fda16406a75e8231f1c2305950a39bbb3edf98e7f6a0807ece2553902129c2ba",
+    "bytes": 101232
+  },
+  "public/media/amber-motion.mp4": {
+    "sha256": "c2b18977d8bab20f7463d86b0ee2b7de90a3ff1be4bef1c6411ac67abf8e69b9",
+    "bytes": 529596
+  },
+  "public/media/audio.webp": {
+    "sha256": "41ce37e6ae8f44954f9b39d3dde728a75391902b31d350652f77f51c66818e32",
+    "bytes": 101770
+  },
+  "public/media/character-studies/lena-performance-v2.mp4": {
+    "sha256": "2b4dc7c348d644787d420d229373c1c579ef8fe6e2b9306119e8109f5dc5b29a",
+    "bytes": 4279426
+  },
+  "public/media/character-studies/lena-poster-v2.webp": {
+    "sha256": "8a018a3db577fc964261bc702f531dc5714a4316a7f962e9e6a0d91ce3096b44",
+    "bytes": 68708
+  },
+  "public/media/cinematic-studies/ignition-poster.webp": {
+    "sha256": "c667a7d973fdd6618985f44d53ff623c64ab7a19801baae22b9d584a2a06923a",
+    "bytes": 50082
+  },
+  "public/media/cinematic-studies/ignition.mp4": {
+    "sha256": "13bb40be1c8f6662f6197a7836bcc25ed91c77a35093b0323e471c98d163a552",
+    "bytes": 937715
+  },
+  "public/media/cinematic-studies/universe-within-ping-pong-v1.mp4": {
+    "sha256": "edd3c6197a85e686a00439833b8a27651504b3af602cfd5164d9f7b9ca8a8e58",
+    "bytes": 3906428
+  },
+  "public/media/cinematic-studies/universe-within-poster.webp": {
+    "sha256": "e96f242ce2dd4398851525f446e9502d4f539ed7879f341e5f7ee7d90cc76e58",
+    "bytes": 100168
+  },
+  "public/media/cinematic-studies/universe-within.mp4": {
+    "sha256": "250b9ad9cf9ac379c28a173b9e0f82b262fa9d09b58cede9bebaccfdea93c634",
+    "bytes": 1956910
+  },
+  "public/media/concept-fragrance.webp": {
+    "sha256": "25d8fbcfa47e14ddd6b1b1b44878110cbbe9538c444f3d77aaad0bd2e00eab58",
+    "bytes": 122886
+  },
+  "public/media/fragrance-after.webp": {
+    "sha256": "25d8fbcfa47e14ddd6b1b1b44878110cbbe9538c444f3d77aaad0bd2e00eab58",
+    "bytes": 122886
+  },
+  "public/media/fragrance-arctic.webp": {
+    "sha256": "a2edce55c93111b638176c9e10445b9008f3ec69b9528002954d691575bed188",
+    "bytes": 166462
+  },
+  "public/media/fragrance-before.webp": {
+    "sha256": "1e60ed697cd8871fb43c43f13ddc54f403fcc0be0f65d0a53d630a18b76500f8",
+    "bytes": 46368
+  },
+  "public/media/fragrance-inferno.webp": {
+    "sha256": "a8e0d0b93152ea8342aec3f174ed7106429089c78696429c6b0f88692bb4c4c3",
+    "bytes": 95342
+  },
+  "public/media/fragrance-obsidian.webp": {
+    "sha256": "ce6018adff58341b49278574731a015757f3e5d97de4568e4b0ef77195dd3fd8",
+    "bytes": 114502
+  },
+  "public/media/hero.webp": {
+    "sha256": "ce6018adff58341b49278574731a015757f3e5d97de4568e4b0ef77195dd3fd8",
+    "bytes": 114502
+  },
+  "public/media/milk-turnaround/manifest.json": {
+    "sha256": "be384417b91b7814db72c561cde8cea5175b7b9e5c49618420068d2d0426ea08",
+    "bytes": 1992
+  },
+  "public/media/milk-turnaround/reference.webp": {
+    "sha256": "c4af4fb2867a34078c1891ea04aa386fe0fab4a5b70550394125b9ee1fd73635",
+    "bytes": 44616
+  },
+  "public/media/milk-turnaround/view-000.webp": {
+    "sha256": "c4af4fb2867a34078c1891ea04aa386fe0fab4a5b70550394125b9ee1fd73635",
+    "bytes": 44616
+  },
+  "public/media/milk-turnaround/view-045.webp": {
+    "sha256": "6673857f6d19bd974b947a08a8401dd1924d0692e994db9b5aff23d2ad181138",
+    "bytes": 63716
+  },
+  "public/media/milk-turnaround/view-090.webp": {
+    "sha256": "47885305d9b884e5905cdecb5a363392208ed4e063bac97c500685a57c9cfbcf",
+    "bytes": 37412
+  },
+  "public/media/milk-turnaround/view-135.webp": {
+    "sha256": "47ffc6d29745ee37c1f8ac8cb193446ef4a215b802eb61b80daa6eb3e2e353ee",
+    "bytes": 61810
+  },
+  "public/media/milk-turnaround/view-180.webp": {
+    "sha256": "9a952e1610cad4a6ae8b8fe8dedb5994c194ee23f3c2fa53fbc1b21f469cd9d1",
+    "bytes": 45232
+  },
+  "public/media/milk-turnaround/view-225.webp": {
+    "sha256": "6192d63b3efa3432de30b1411b56b09c7134f2298808ec83a4d97ffbb07d2e2f",
+    "bytes": 55924
+  },
+  "public/media/milk-turnaround/view-270.webp": {
+    "sha256": "0cf3e6fe56699bb3b40e550c4f836671eb89a2253aa6e1cfdeca474e3d069501",
+    "bytes": 35650
+  },
+  "public/media/milk-turnaround/view-315.webp": {
+    "sha256": "98f8cb1573cd8426ef2d94b9bb1ec9f87ffb511d47d65fed1ed1b57cbce918af",
+    "bytes": 59004
+  },
+  "public/media/product-turnaround/manifest.json": {
+    "sha256": "2984e0131ebd164ca0b65b35651313b970daaa5ce29d68f917124ca4e9ca5189",
+    "bytes": 1328
+  },
+  "public/media/product-turnaround/reference.webp": {
+    "sha256": "db9284e11f2cd3917043ac303154b26fbed817626d91dda9840262478c32df2c",
+    "bytes": 35374
+  },
+  "public/media/product-turnaround/view-000.webp": {
+    "sha256": "db9284e11f2cd3917043ac303154b26fbed817626d91dda9840262478c32df2c",
+    "bytes": 35374
+  },
+  "public/media/product-turnaround/view-045.webp": {
+    "sha256": "fc0aa4c45e4fcdd50180aabfd98680420472046eba6f2b710214b74ab0bc844d",
+    "bytes": 41890
+  },
+  "public/media/product-turnaround/view-090.webp": {
+    "sha256": "ad800d3754e1ab236e3a18dda1bae92afe04790f4ad8b4c756eb92354626602b",
+    "bytes": 24984
+  },
+  "public/media/product-turnaround/view-135.webp": {
+    "sha256": "ce1d99f0d1794b06d351d8bf465ac3f0d94af4006a3b9b90b31756d89de9aed8",
+    "bytes": 41388
+  },
+  "public/media/product-turnaround/view-180.webp": {
+    "sha256": "675bd03bad73eaedb8ec38d75a6782beac0f592c4e12d11d8de5cafbd13cbc9d",
+    "bytes": 36144
+  },
+  "public/media/product-turnaround/view-225.webp": {
+    "sha256": "8faded5d482d977d9774bf171329ec0bd2d33ee51f29b47ef127e45d3609a50d",
+    "bytes": 43600
+  },
+  "public/media/product-turnaround/view-270.webp": {
+    "sha256": "c0a02b849265d0c0c91a2872191922a6da85c97cdfb74e7386f17abcac6ac013",
+    "bytes": 23920
+  },
+  "public/media/product-turnaround/view-315.webp": {
+    "sha256": "040d26306a1b5a70204ac3dfc169fd8995cbe168fa6fdfaa39b790024332f833",
+    "bytes": 42228
+  },
+  "public/media/ritual-motion.mp4": {
+    "sha256": "9f2237e76fff1d0ced25eb5015138034fbf904b78add053b13fa0351f184ee70",
+    "bytes": 351301
+  },
+  "public/media/sequence/frame-00.svg": {
+    "sha256": "57cc2ad8a1771043eb1a01a8ad555893955b7e4b61340c9615124371a5327a63",
+    "bytes": 2745
+  },
+  "public/media/sequence/frame-01.svg": {
+    "sha256": "341051a74fdd7332ff8639f19884e984f966f232d7557c99d10c6ab2ee9b885a",
+    "bytes": 2745
+  },
+  "public/media/sequence/frame-02.svg": {
+    "sha256": "b94cef9121694b959225e8346ef43a8990100184d8c8f3a87877e75217a6a35c",
+    "bytes": 2745
+  },
+  "public/media/sequence/frame-03.svg": {
+    "sha256": "aab2ab5f4d29b5c0373d3422941abea5006759b56d66207ae10cf3006e4d0c70",
+    "bytes": 2609
+  },
+  "public/media/sequence/frame-04.svg": {
+    "sha256": "2c29903aa3b991ba01114c1f5e78dbf3309e69e8409529f539d3b4fc05b2584c",
+    "bytes": 2609
+  },
+  "public/media/sequence/frame-05.svg": {
+    "sha256": "a055f1b10d0bdd2d0b028f7bcc4a1d296fb22ce8e40bdc4f0d6a873085d6ca94",
+    "bytes": 2609
+  },
+  "public/media/sequence/frame-06.svg": {
+    "sha256": "e07b1bc3c04524188c21bd2a6b6a62bcdb529e41e34810aea316b8dd9550f944",
+    "bytes": 2609
+  },
+  "public/media/sequence/frame-07.svg": {
+    "sha256": "2f6088f324a3eca359cffd2ce125fa8af3b131f14ee8e9c549fea870642b678e",
+    "bytes": 2609
+  },
+  "public/media/sequence/frame-08.svg": {
+    "sha256": "6ea736df8af48b44e977709f20c0abd4c68eb2b96ee9a5a6f92db3c2e674b121",
+    "bytes": 2609
+  },
+  "public/media/sequence/frame-09.svg": {
+    "sha256": "d65c4177e43a6fc8b3fbaa3ccf0aea4438d8012befe8f0308ebfa255b9ad5db4",
+    "bytes": 2745
+  },
+  "public/media/sequence/frame-10.svg": {
+    "sha256": "850df089b4b9a401fe3713105c062e2adfa190823a772a39295199ac6b497a59",
+    "bytes": 2745
+  },
+  "public/media/sequence/frame-11.svg": {
+    "sha256": "3a03a135d59ada3c0a45bebd6fe9cc0d858ce3627a46c5c1c06a57e4ee9a4404",
+    "bytes": 2745
+  },
+  "public/media/service-studies/universe-passage.webp": {
+    "sha256": "e52f9e696ecf12ff7513db6f48406f6603025f9f57ccdb746c5a8a3a481b84e3",
+    "bytes": 18472
+  },
+  "public/media/service-studies/universe-reveal.webp": {
+    "sha256": "ba5e392a455e342b083d3b114ef127b3bde4d45eca2d2e78567752f606ccf0bf",
+    "bytes": 50172
+  },
+  "public/media/skincare.webp": {
+    "sha256": "3b64dd5357dbf5ee3eba0f3bdc5f3eb2fae85388064ec7dea27846f01b883d57",
+    "bytes": 158046
+  },
+  "public/media/soap-turnaround/manifest.json": {
+    "sha256": "04c691d22e31bc0ad1ef7a27168a4f93f550100dda7950105ac5675d927f532c",
+    "bytes": 2460
+  },
+  "public/media/soap-turnaround/reference.webp": {
+    "sha256": "c6a0b77e99e03636e3871de7e7fcb2dca13d9510cf0729c2f116da6d7baa35d4",
+    "bytes": 53076
+  },
+  "public/media/soap-turnaround/view-000.webp": {
+    "sha256": "c6a0b77e99e03636e3871de7e7fcb2dca13d9510cf0729c2f116da6d7baa35d4",
+    "bytes": 53076
+  },
+  "public/media/soap-turnaround/view-045.webp": {
+    "sha256": "b7e42666f34c5f28349725ab87641e4a3185550fdf054bcad1a8e2d54c2a6039",
+    "bytes": 50104
+  },
+  "public/media/soap-turnaround/view-090.webp": {
+    "sha256": "37ba31864ca167acc486b60b2b83957701a498476b544b85648bdd1a4f3b6852",
+    "bytes": 20502
+  },
+  "public/media/soap-turnaround/view-135.webp": {
+    "sha256": "e65bdfce6164286e5d463d18571029a38fc3ef9d5290889334d6fcc0ee5ffc6d",
+    "bytes": 53658
+  },
+  "public/media/soap-turnaround/view-180.webp": {
+    "sha256": "4ead3af8ce0e380f36b4b6a33c25a9911eec2ec681f2681260e9f549b5e38ba8",
+    "bytes": 55404
+  },
+  "public/media/soap-turnaround/view-225.webp": {
+    "sha256": "9af3f93548be34927ad30fce7b79e3c4bffd334c35f9903e176954cfebd6b697",
+    "bytes": 54632
+  },
+  "public/media/soap-turnaround/view-270.webp": {
+    "sha256": "5d150c1d92a6b9bbb998c297e1018a0bd72da4513122eb8da816d60af984fb04",
+    "bytes": 19788
+  },
+  "public/media/soap-turnaround/view-315.webp": {
+    "sha256": "6986c66109e334d5f559047a43ef282381c689489d242df5ac20ec018125bb5d",
+    "bytes": 54564
+  },
+  "public/media/studios/artwork/after-sunset.svg": {
+    "sha256": "f4baaf72c2759e94d4a55eac1e45f10fe1d853c7beb921751877754404df1e25",
+    "bytes": 5229
+  },
+  "public/media/studios/artwork/crown-of-ashes-sapphire.webp": {
+    "sha256": "552a48d83b9a15f019b0c7e5472b3d680c3a92d7a5cfe2d7ad8d0d5a855c4d46",
+    "bytes": 139284
+  },
+  "public/media/studios/artwork/crown-of-ashes.svg": {
+    "sha256": "6051b07e97802381b6c021993ca54820274e7108c47f8261968a2f6d2ade7172",
+    "bytes": 2122
+  },
+  "public/media/studios/artwork/experimental-sessions.svg": {
+    "sha256": "334e4c206e209a950a92fcbec45f9de0d710bc908278fce5e6d4cb867b9541a8",
+    "bytes": 3670
+  },
+  "public/media/studios/artwork/lena-archmage.webp": {
+    "sha256": "538b7480bfc1ce113ad18e7f65ca64b5bc56cba83ba55a4732b37e86d0a2715c",
+    "bytes": 316558
+  },
+  "public/media/studios/artwork/lena-profile.png": {
+    "sha256": "38102bd8e534da92a565bcc608c72d09dc69d728f66129195ba456d9731903d4",
+    "bytes": 2430764
+  },
+  "public/media/studios/artwork/rook-profile.png": {
+    "sha256": "4b2408eecf3e162a134d31f7934b11a5dead3350f7bbbf93f4600ef4d78f6133",
+    "bytes": 2533801
+  },
+  "public/media/studios/artwork/rook-selected-recordings.svg": {
+    "sha256": "33aeee10f01ffcd39a7cc94778225ef6fe2d621e5c4453298934303c01e0ee7e",
+    "bytes": 2553
+  },
+  "public/media/studios/audio/a-light-upon-the-water.mp3": {
+    "sha256": "42026ef4f0ab697714a1404bbf6ea57794c85f83ca51c99aa645cf32c9afa8c6",
+    "bytes": 5965176
+  },
+  "public/media/studios/audio/body-language.mp3": {
+    "sha256": "48c5f28f8460346efb2e3c6955efd488dea4c5cb3a70f61f71a1c010ab589f3c",
+    "bytes": 4660712
+  },
+  "public/media/studios/audio/crown-of-ashes.mp3": {
+    "sha256": "82a11d41a52a0a07e2b562c7c4b634fd2ec4ce4ffa26226f204ad471038c40d4",
+    "bytes": 6750942
+  },
+  "public/media/studios/audio/daughter-of-the-north.mp3": {
+    "sha256": "9b3d5aa94a32a6e935ec7885be88356202c860c85963533fbd8a02cea6fefb29",
+    "bytes": 5709457
+  },
+  "public/media/studios/audio/lost-in-the-blue.mp3": {
+    "sha256": "e904f976dbf143a8c0d83fd514b7dba539f2186f0ede8417e085695057b73733",
+    "bytes": 6304260
+  },
+  "public/media/studios/audio/midnight-in-paradise.mp3": {
+    "sha256": "92d176ad2104de08a07b0fabbe261f900fe58aa94f4751043bf7df9cbded39c4",
+    "bytes": 6819038
+  },
+  "public/media/studios/audio/northern-lights.mp3": {
+    "sha256": "807682e6dea7859a92da46a00c2e1e9e4f6eac01dff65fc66db298b4c31f8529",
+    "bytes": 6804718
+  },
+  "public/media/studios/audio/one-more-sunrise.mp3": {
+    "sha256": "dceb7055f16ca4c5fe9787510d99e4e8776322b1294d5437c389b9be5cb5e80f",
+    "bytes": 5354173
+  },
+  "public/media/studios/audio/rook-captain-of-the-couch.mp3": {
+    "sha256": "dd618a53d746bad598f083d8fc91a4ba60a98999ae67507c0cccaf85d0ba69de",
+    "bytes": 5790436
+  },
+  "public/media/studios/audio/rook-i-remember-the-rain.mp3": {
+    "sha256": "cb8f154edef078ff6c6e7c3ff852161fbd10c77c819a79045fd54b43d5bd84f2",
+    "bytes": 6909417
+  },
+  "public/media/studios/audio/rook-what-an-unfortunate-fate.mp3": {
+    "sha256": "82c9aef17ffcce59111dd8cfad72c6735ef43f70fe81138e1d64ebd7c354a2af",
+    "bytes": 5594303
+  },
+  "public/media/studios/audio/royal-trouble.mp3": {
+    "sha256": "fc0b560d16024d22b031ef40f60f196682bdb95edcf8037e720eb01cb6c1a0a7",
+    "bytes": 5086109
+  },
+  "public/media/studios/audio/salt-on-my-skin.mp3": {
+    "sha256": "b0900df57cd2d944e664b1a4c4768992f65b4fb04f4e4ba03aacf0a2fe6a4e83",
+    "bytes": 5425557
+  },
+  "public/media/studios/audio/set-the-night-on-fire.mp3": {
+    "sha256": "36a186394f17833120c98bc0380b91d82d92e65f62ddb51115e06ec2a8420987",
+    "bytes": 4103517
+  },
+  "public/media/studios/audio/the-crown-can-wait.mp3": {
+    "sha256": "558a2cc6297ef26eec705d99571315b929ae9d98454cc3228b430603ec782625",
+    "bytes": 5584917
+  },
+  "public/media/studios/audio/under-your-spell.mp3": {
+    "sha256": "880e58b3cfa2ca84b0da7b6ccbd6afaf1dc35f4f6a747f57245c5d707150f668",
+    "bytes": 7380591
+  },
+  "public/media/studios/audio/velvet-and-sin.mp3": {
+    "sha256": "7a378384cec3bde0c25e9eb4977f2f94c7e17e54c5279009f146a89b901741d4",
+    "bytes": 5690442
+  },
+  "public/media/virtual-stage/clay-poster.webp": {
+    "sha256": "4c23d92083b59884ec343c9c91ac2f4f6821a4ddd8a8adf0ba417e8c6d1c349c",
+    "bytes": 38578
+  },
+  "public/media/virtual-stage/clay.mp4": {
+    "sha256": "0a18aee4da0c1bf3e123b3680f02b718676f0ad7ae58057ac9beeadf9996616a",
+    "bytes": 905103
+  },
+  "public/media/virtual-stage/drowned-cathedral-poster.webp": {
+    "sha256": "8fe738f3ec4d52cd6a166f86718a71bcb9619e15e9233615528af8913c4f8017",
+    "bytes": 135086
+  },
+  "public/media/virtual-stage/drowned-cathedral.mp4": {
+    "sha256": "5a4f7da493a6c2e6a0c74b9b00cb28a18e6821b83f3cf061d17b337d3f80dc5d",
+    "bytes": 2645703
+  },
+  "public/media/virtual-stage/forgotten-sanctuary-poster.webp": {
+    "sha256": "789c53e992749732e292b38c3e1ca626511b38e449a988fc69c7de81857c651f",
+    "bytes": 180882
+  },
+  "public/media/virtual-stage/forgotten-sanctuary.mp4": {
+    "sha256": "f70fb558bd06df75a668b34970c7af4d1e73716a8b16ab1fafcbe9726c6bdb9d",
+    "bytes": 3446266
+  },
+  "public/media/virtual-stage/singularity-engine-poster.webp": {
+    "sha256": "adaa850b13ebee6bce49386889eafb07dec5cc5fb172ab66ab36cf6ef02276a8",
+    "bytes": 82302
+  },
+  "public/media/virtual-stage/singularity-engine.mp4": {
+    "sha256": "71ba47c749c4fc999a9fe9f0588791f4765ce181e5f07c01e745777da2976c24",
+    "bytes": 1782009
+  },
+  "public/media/watch-study/business-wrist.webp": {
+    "sha256": "0d0b423db463e6b4df4f544c16de96566d4db72f1afa2c2b886d57c232c2223f",
+    "bytes": 243926
+  },
+  "public/media/watch-study/creative.webp": {
+    "sha256": "875ff8ba7aa610c70f8de053a24981b8b9e2d8dd202555a62ee2a79f04cc636f",
+    "bytes": 334138
+  },
+  "public/media/watch-study/manifest.json": {
+    "sha256": "17ec006c5c571478d947500817b745c686f20c7d24dfa07cbbe834ce00efffcc",
+    "bytes": 1470
+  },
+  "public/media/watch-study/presentation-box.webp": {
+    "sha256": "626eb287caccbe24eb3753923c6bbf491dc66cc48ad3ae3afd9e5944477f9c4a",
+    "bytes": 217574
+  },
+  "public/media/watch-study/studio.webp": {
+    "sha256": "fcebb1b8b491b2c4f2abdf9c264862487a9dc8f1fa41541a9adb0654b4e45ff4",
+    "bytes": 159104
+  },
+  "public/media/web008/academy-approach.webp": {
+    "sha256": "7c1342828f875ae6d841d751512615b1baf0c9d4c9e3f07f3ae0f934ebc4a0ff",
+    "bytes": 1035654
+  },
+  "public/media/web008/academy-cliff.webp": {
+    "sha256": "2b9b9c2d8d9901a253de1847dafb8340d4a34ca59f988c47bb357e87b952a052",
+    "bytes": 856750
+  },
+  "public/media/web008/academy-garden.webp": {
+    "sha256": "64447dca568e869ce485c4400f62218161136fefc93f5c69536edb0826043be0",
+    "bytes": 1022728
+  },
+  "public/media/web008/academy-hero.webp": {
+    "sha256": "9d575528d6c897d876f0ba6ef589b36bd8db3d6cd899ed4ce7f970dce595fe4d",
+    "bytes": 954752
+  },
+  "public/media/web008/academy-overlook.webp": {
+    "sha256": "b12f745721b5f42a47317c97aaba9739182e7895d523ea17accda314fc0dccef",
+    "bytes": 827620
+  },
+  "public/media/web008/academy-undercroft.webp": {
+    "sha256": "9189109197b13f54afc1a14dadc9d3e9518c93733024e725bbf7fe0fa003aad7",
+    "bytes": 989850
+  },
+  "public/media/web008/academy-waterfall.webp": {
+    "sha256": "d9a2874724f2b13b5e9807c6f195d3f5c320857c9452b15f48bbb8357846f719",
+    "bytes": 886674
+  },
+  "public/media/web008/amethyst-court.webp": {
+    "sha256": "e29215fec3a05f43907bd9e1cf0f4110cc5c88b4fe6fb2150cedc1994a8b0769",
+    "bytes": 452262
+  },
+  "public/media/web008/crown-after.webp": {
+    "sha256": "bf5d724d48c9ea851ee90fea22e24ee24676cd68b195f331d80aa1ca041e6ea8",
+    "bytes": 309546
+  },
+  "public/media/web008/crown-before.webp": {
+    "sha256": "b3e11bb54cdbbe0920c9eb48c6ea2b1cccd11c4c71903b1136452823a4d40dee",
+    "bytes": 310238
+  },
+  "public/media/web008/ember-court.webp": {
+    "sha256": "69175721ea6ceadd943079b60326a964685eea4df0bcfb72850171ad3b94a23c",
+    "bytes": 460042
+  },
+  "public/media/web008/hall-first.webp": {
+    "sha256": "d9d276e4dac831cbee959e1470868e7fee45528766055a252447d36f6d987463",
+    "bytes": 477118
+  },
+  "public/media/web008/hall-mastery-annotated.webp": {
+    "sha256": "0b8aa6d26f19d6ad8dfdc2c71617188900f66741cb541da385568f6f77748430",
+    "bytes": 1679918
+  },
+  "public/media/web008/hall-mastery.webp": {
+    "sha256": "f02c0224badd74820ecd9864042f624aabc3a40766cf83c4417e27f5da09cea0",
+    "bytes": 1367402
+  },
+  "public/media/web008/head-after.webp": {
+    "sha256": "c571b4050c0f22bb7bfb9e0b30d530c8d121d24db871e2bb4534b531a7853cb9",
+    "bytes": 315440
+  },
+  "public/media/web008/head-before.webp": {
+    "sha256": "7f0a37aedfc419694d9679b5ea8d78bff0e5506baa5e87a1c9f82d6656b20dab",
+    "bytes": 315692
+  },
+  "public/media/web008/oak-after.webp": {
+    "sha256": "7348addf8ae0c9a2bbfa69bcb4b2bab7f18177d529f79cb5391a5d732d693476",
+    "bytes": 741346
+  },
+  "public/media/web008/oak-before.webp": {
+    "sha256": "7c9e1fafc6618d91488222e010cee8622c56e4e8458bcfae5216d19630fc744e",
+    "bytes": 679186
+  },
+  "public/media/web008/q-contact.webp": {
+    "sha256": "1298a78bdf31c466030f12e310cb54cd3343e07f5447fdff82ed1cee35ed8a43",
+    "bytes": 296150
+  },
+  "public/media/web008/q-window.webp": {
+    "sha256": "f6824274f044e4d87c908deb0e58ec783569db824f176c7bb258a19d5ed12243",
+    "bytes": 315770
+  },
+  "public/media/web008/q14-guarding.webp": {
+    "sha256": "7dcd255886a5e546371b4f22dac300de8cb16c40d16a3d6c8c64d098c501cfb5",
+    "bytes": 275888
+  },
+  "public/media/web008/q14-interfaces.webp": {
+    "sha256": "2e6d74e5381d24a966933a8dab2fdc7d83e92e186d60cc8515614fdd443d29af",
+    "bytes": 380878
+  },
+  "public/media/web008/q14-partitions.webp": {
+    "sha256": "192f09f34e572c7577c9c8e1c8ff4509abb1f74e16e0f305a5ff73c5ae01b32a",
+    "bytes": 499356
+  },
+  "public/media/web008/q14-roof-bearing.webp": {
+    "sha256": "3f679581ed182bfeb8b4445abefb8dd6d6f20d0006e5acfe5e3143cdbc24084d",
+    "bytes": 300284
+  },
+  "public/media/web008/q14-roof-junctions.webp": {
+    "sha256": "ccfca27d4a25a4a6bbea84b0471ff10dff1f844a4247c84d403c1098482277d4",
+    "bytes": 514118
+  },
+  "public/media/web008/q14-window.webp": {
+    "sha256": "93b763be6b157967e3adb999eba64f97dee944f614f1613b0a7f5fef8bc28b76",
+    "bytes": 279908
+  },
+  "public/media/web008/q18-chamber-marks.svg": {
+    "sha256": "02edf088fb8b823fd3cbf9600eba5d891d3c08d9c3391be280e8785a3dc2b253",
+    "bytes": 1283
+  },
+  "public/media/web008/q18-chamber.webp": {
+    "sha256": "a30305d7016007c323bf8693088ba84999611ee5a746e5999707ea3f86ac65e9",
+    "bytes": 594502
+  },
+  "public/media/web008/q18-crown-marks.svg": {
+    "sha256": "7a355b9fdc9e3963cdb4acf76df72673da27e2f50b418ec52d395b09876477b6",
+    "bytes": 700
+  },
+  "public/media/web008/q18-crown.webp": {
+    "sha256": "63419b5ecea79407b58446e191a80387636d0cc82283c5ba228c5e3b5d463367",
+    "bytes": 480078
+  },
+  "public/media/web008/q18-window-marks.svg": {
+    "sha256": "4125c89fcd6e956e6f9eb807acc7ef64f2226f807a2523b998f827d354a38cd2",
+    "bytes": 425
+  },
+  "public/media/web008/q18-window.webp": {
+    "sha256": "a23762ae2dd6d25213847c6b72cb31bff14648e2b22ceec4282ed3c71004955c",
+    "bytes": 506096
+  },
+  "public/media/web008/sapphire-court.webp": {
+    "sha256": "14d38cab0ce29a1a5d4685f4d45e7463a99d7b7252c6ce6094e0f0b87dcaf62a",
+    "bytes": 1189276
+  },
+  "public/media/web008/sapphire-gallery.webp": {
+    "sha256": "439ae1290a3ef92d50d798ee9c4a59b3a6e662e1e6d85e22dca8bc55e41ded35",
+    "bytes": 1103062
+  },
+  "public/media/web008/sapphire-hero.webp": {
+    "sha256": "af78fd1d9fbc5fdc92c8aa8fb5c90b75a9d7b0439ff1ef757e0d7180603e1bc0",
+    "bytes": 1148620
+  },
+  "public/media/web008/sapphire-interior.webp": {
+    "sha256": "acef8191c8fc80d54f4f7ff1487f10f7f656d51e560f7ae57a7ebb7ca0287f64",
+    "bytes": 869600
+  },
+  "public/media/web008/sky-sapphire-court.webp": {
+    "sha256": "215156d821ae94a8f500f37c6e27d55514fc31c3a869ee414a0e09fc6d796fd0",
+    "bytes": 479362
+  },
+  "public/media/web008/stone-detail.webp": {
+    "sha256": "491fbc94746cb497c66de267cbba693a1cf2467f2b927e13c2e142ab13803f58",
+    "bytes": 774912
+  },
+  "public/media/web009d-f008/f007-approach.webp": {
+    "sha256": "0478a0a13f5d493656dd15be21a5c554c76d3d487c3ce2c6b6175708751bae5c",
+    "bytes": 1022222
+  },
+  "public/media/web009d-f008/f007-cliff-path.webp": {
+    "sha256": "8bb8f12e88b4999c94c815a58dea2779a7064decaa51d6a15362bbc6d1f392b7",
+    "bytes": 816992
+  },
+  "public/media/web009d-f008/f007-court.webp": {
+    "sha256": "bd794f5543e54adf23ef71166f959bd674816346ca857f7bd062ea7c7afc0e98",
+    "bytes": 1117714
+  },
+  "public/media/web009d-f008/f007-gallery.webp": {
+    "sha256": "e077788a722a8605e2dd68d4757e1678b9cc3cd1d2f8246cb92568ff5d2706f1",
+    "bytes": 1047388
+  },
+  "public/media/web009d-f008/f007-garden.webp": {
+    "sha256": "5f8a82bace05f9299a4bca3a0f16b31b1dd1dd0e1426700e6053710c9a59908e",
+    "bytes": 1009814
+  },
+  "public/media/web009d-f008/f007-hero-rear.webp": {
+    "sha256": "ed7f4f1c1e83d443170f2af0d922354916b81d602cd95b80e4afa336504fb7f9",
+    "bytes": 1059608
+  },
+  "public/media/web009d-f008/f007-hero-sky.webp": {
+    "sha256": "fe3eb85bb01dda288a4c39ca7bbcf4dedce454f3c1fa76c00a2dc822eafa2a43",
+    "bytes": 981386
+  },
+  "public/media/web009d-f008/f007-hero-west.webp": {
+    "sha256": "7ebedad56dc13f336e7d5b19f13ab695c7041bbf3f510fc899e93a47018fc22a",
+    "bytes": 1066084
+  },
+  "public/media/web009d-f008/f007-hero.webp": {
+    "sha256": "6980b5a543c9ae70bcc5d5216e9065bc7e266b8d8804821f142fa89ac5ba8e23",
+    "bytes": 923328
+  },
+  "public/media/web009d-f008/f007-overlook-inward.webp": {
+    "sha256": "bdc47d0f5a9b66e8f2039114ba64679a2466405c3dac77ea43261a21ffdfda0f",
+    "bytes": 965536
+  },
+  "public/media/web009d-f008/f007-overlook.webp": {
+    "sha256": "a4325ced5795609885ac4caa7102505b1c3232229fdad5f3c900bcc111434fc6",
+    "bytes": 774994
+  },
+  "public/media/web009d-f008/f007-undercroft.webp": {
+    "sha256": "7a85e3736db511d378c5391e9594bd84fcb8bbd769b8681b4ad96b5438c9f557",
+    "bytes": 973504
+  },
+  "public/media/web009d-f008/f007-waterfall.webp": {
+    "sha256": "e81fbb740f7a76e52bd2b89ce22429c5826e306a278f0cd7e8cb6c5954cf6911",
+    "bytes": 871478
+  },
+  "public/media/web009d-f008/f008-approach.webp": {
+    "sha256": "7bc00d0dceb2f8ffbcf715d46037d2a67bd62f5847aaaa3832f458a95a7dd313",
+    "bytes": 1148898
+  },
+  "public/media/web009d-f008/f008-cliff-path.webp": {
+    "sha256": "8203e0e47915e1e235ca974ac1c540d023cfaddad6df60a17e4e6d04921c846a",
+    "bytes": 1034046
+  },
+  "public/media/web009d-f008/f008-court.webp": {
+    "sha256": "fa8774903be2f2fad158a622753af9fdd79761804c715336c636333d68d88fb8",
+    "bytes": 1117818
+  },
+  "public/media/web009d-f008/f008-gallery.webp": {
+    "sha256": "19620aa934ba66e616255e875ddbb652a1384ab056bdb7730ca288a97811415d",
+    "bytes": 1047288
+  },
+  "public/media/web009d-f008/f008-garden.webp": {
+    "sha256": "e3a37572b585f8f9458044420b1adbcf7ac63a9da65f725a68467e9a88c437a4",
+    "bytes": 1091746
+  },
+  "public/media/web009d-f008/f008-hero-rear.webp": {
+    "sha256": "3fdca1aeb63f0b286f72dca7b9b619f9eb6938e2430a68bc7ab5f92f7e731cc4",
+    "bytes": 1119846
+  },
+  "public/media/web009d-f008/f008-hero-sky.webp": {
+    "sha256": "592f2d202fc81f5c801e1fcd95e74865e107b54141f7ec0783a0a9895545e63c",
+    "bytes": 1021366
+  },
+  "public/media/web009d-f008/f008-hero-west.webp": {
+    "sha256": "9870dd87be2eaf34e23f4daa487ab1a7e8531d888ab166f0c29b4a081daef158",
+    "bytes": 1163330
+  },
+  "public/media/web009d-f008/f008-hero.webp": {
+    "sha256": "6f9ac6fe68b64653ab4e771b45a617f00220ceba4719ce45dbd3362427294940",
+    "bytes": 997260
+  },
+  "public/media/web009d-f008/f008-overlook-inward.webp": {
+    "sha256": "e649c2a859616e3f48ae985217a26f79cdae31e6bc3e77772901997799119779",
+    "bytes": 1012810
+  },
+  "public/media/web009d-f008/f008-overlook.webp": {
+    "sha256": "2db04f7b1964333597bb1676d4e37a1d1ffad2f648cba6fc7d60cb0845da7ef9",
+    "bytes": 775048
+  },
+  "public/media/web009d-f008/f008-undercroft.webp": {
+    "sha256": "2db1fcebb72c887476b770eb2d1d5493717dbb2a7e1c7e3a3816940f0424ce34",
+    "bytes": 1171356
+  },
+  "public/media/web009d-f008/f008-waterfall.webp": {
+    "sha256": "9d535d670bc2c03db562bafa208def6407b27957c00c6ad15f3001c9cdbfb845",
+    "bytes": 1196256
+  },
+  "public/release.json": {
+    "sha256": "7dc753c0934daf092ea5b3950e4704e7026c4743f5c3d964c15f36ffbe0dbff8",
+    "bytes": 112
+  }
+}

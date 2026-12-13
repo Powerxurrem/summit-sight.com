@@ -1,8 +1,6 @@
 import type { MetadataRoute } from "next";
 
 export default function robots(): MetadataRoute.Robots {
-  return {
-    rules: { userAgent: "*", allow: "/" },
-    sitemap: new URL("/sitemap.xml", process.env.SITE_URL || "https://summit-sight.com").href,
-  };
+  const origin = process.env.SITE_URL || "https://summit-sight.com";
+  return { rules: { userAgent: "*", allow: "/", disallow: "/review/" }, sitemap: new URL("/sitemap.xml", origin).href };
 }

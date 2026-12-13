@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { Header } from "./components/header";
 import { Footer } from "./components/brand";
+import { StudiosPlaybackProvider } from "./components/studios-player";
 import "./globals.css";
 
 const geist = localFont({ src: "../node_modules/next/dist/next-devtools/server/font/geist-latin.woff2", variable: "--font-geist", display: "swap", weight: "100 900" });
@@ -17,5 +18,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en" className={geist.variable}><body><a className="skip-link" href="#main">Skip to content</a><Header/>{children}<Footer/></body></html>;
+  return <html lang="en" className={geist.variable}><body><StudiosPlaybackProvider><a className="skip-link" href="#main">Skip to content</a><Header/>{children}<Footer/></StudiosPlaybackProvider></body></html>;
 }
