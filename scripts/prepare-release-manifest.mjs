@@ -9,12 +9,12 @@ const paths = [...await files("app"), ...await files("public"), "next.config.ts"
   .filter(path => path !== "public/release.json").sort();
 const sources = {};
 for (const path of paths) sources[path] = hash(await readFile(path));
-const marker = { release: "WEB012-20261214", sourceDigest: hash(JSON.stringify(sources)) };
+const marker = { release: "WEB013-20261223", sourceDigest: hash(JSON.stringify(sources)) };
 await writeFile("public/release.json", `${JSON.stringify(marker)}\n`);
 const media = {};
 for (const path of (await files("public")).sort()) {
   const bytes = await readFile(path);
   media[path] = { sha256: hash(bytes), bytes: bytes.length };
 }
-await writeFile("docs/web-012-release/media-manifest.json", `${JSON.stringify(media, null, 2)}\n`);
+await writeFile("docs/web-013-release/media-manifest.json", `${JSON.stringify(media, null, 2)}\n`);
 console.log(`Prepared ${marker.release}, ${Object.keys(media).length} public files, source ${marker.sourceDigest}.`);

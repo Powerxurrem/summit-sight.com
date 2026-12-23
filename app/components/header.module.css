@@ -1,6 +1,6 @@
 .header :global(.main-nav){gap:clamp(12px,1.6vw,27px)}
 @media(max-width:1300px){.header :global(.header-cta){display:none}}
-@media(min-width:761px) and (max-width:1000px){
+@media(min-width:761px) and (max-width:1180px){
   .header :global(.menu-toggle){display:block}
   .header :global(.main-nav){display:none;position:absolute;top:96px;left:0;right:0;padding:22px 6% 32px;background:#181815;border-bottom:1px solid var(--line);gap:3px}
   .header :global(.main-nav.is-open){display:flex;flex-direction:column;align-items:stretch}

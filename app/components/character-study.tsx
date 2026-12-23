@@ -44,7 +44,7 @@ export function CharacterStudy() {
     }
   }
 
-  return <figure className={styles.study}>
+  return <figure id="character-performance" className={styles.study}>
     <div className={styles.frame}>
       <video ref={videoRef} id={videoId} className={styles.video} src={source} poster={poster} width={1920} height={1080}
         playsInline disablePictureInPicture disableRemotePlayback preload="none" aria-label="Lena character performance, with audio"

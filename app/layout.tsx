@@ -9,11 +9,11 @@ const geist = localFont({ src: "../node_modules/next/dist/next-devtools/server/f
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL || "https://summit-sight.com"),
-  title: { default: "Summit Sight — Independent AI Research & Development", template: "%s — Summit Sight" },
-  description: "An independent laboratory building coordinated, practical and accountable AI systems. Explore Vestaryn, Cinema Lab, Silen and Crown of Ashes.",
+  title: { default: "Summit Sight — Independent Creative Technology Studio", template: "%s — Summit Sight" },
+  description: "An independent creative technology studio exploring original worlds, cinematic stories, characters, digital assets, sound and music.",
   alternates: { canonical: "/" },
   robots: { index: true, follow: true },
-  openGraph: { images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Summit Sight — Independent AI Research & Development" }], title: "Summit Sight — Beyond the Summit", description: "Independent AI research, coordinated specialist work and human judgment. Explore the projects and their evidence.", siteName: "Summit Sight", type: "website", url: "/" },
+  openGraph: { images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Summit Sight — Independent Creative Technology Studio" }], title: "Summit Sight — Beyond the Summit", description: "Original worlds, cinematic storytelling and music. Explore the work and the creative technologies taking shape behind it.", siteName: "Summit Sight", type: "website", url: "/" },
   twitter: { card: "summary_large_image" },
 };
 

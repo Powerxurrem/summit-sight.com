@@ -6,7 +6,7 @@ import { useState } from "react";
 import { Arrow, Brand } from "./brand";
 import styles from "./header.module.css";
 
-const links = [["/", "Home"], ["/vestaryn", "Vestaryn"], ["/crown-of-ashes", "Crown of Ashes"], ["/studios", "Studios"], ["/projects", "Projects"], ["/work", "Work"], ["/about", "About"], ["/contact", "Contact"]];
+const links = [["/", "Home"], ["/vestaryn", "Vestaryn"], ["/crown-of-ashes", "Crown of Ashes"], ["/studios", "Studios"], ["/work", "Work"], ["/research", "Research"], ["/projects", "Projects"], ["/about", "About"], ["/contact", "Contact"]];
 
 export function Header() {
   const pathname = usePathname();
