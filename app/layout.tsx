@@ -5,15 +5,15 @@ import { Footer } from "./components/brand";
 import { StudiosPlaybackProvider } from "./components/studios-player";
 import "./globals.css";
 
-const geist = localFont({ src: "../node_modules/next/dist/next-devtools/server/font/geist-latin.woff2", variable: "--font-geist", display: "swap", weight: "100 900" });
+const geist = localFont({ src: "./fonts/geist-latin.woff2", variable: "--font-geist", display: "swap", weight: "100 900" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL || "https://summit-sight.com"),
   title: { default: "Summit Sight — Independent Creative Technology Studio", template: "%s — Summit Sight" },
-  description: "An independent creative technology studio exploring original worlds, cinematic stories, characters, digital assets, sound and music.",
+  description: "Discover digital assets, creative products and original entertainment from Summit Sight, an independent creative technology studio.",
   alternates: { canonical: "/" },
   robots: { index: true, follow: true },
-  openGraph: { images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Summit Sight — Independent Creative Technology Studio" }], title: "Summit Sight — Beyond the Summit", description: "Original worlds, cinematic storytelling and music. Explore the work and the creative technologies taking shape behind it.", siteName: "Summit Sight", type: "website", url: "/" },
+  openGraph: { images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Summit Sight — Independent Creative Technology Studio" }], title: "Summit Sight — Beyond the Summit", description: "Explore digital assets, original worlds, films and music. Discover creative products from Summit Sight.", siteName: "Summit Sight", type: "website", url: "/" },
   twitter: { card: "summary_large_image" },
 };
 
